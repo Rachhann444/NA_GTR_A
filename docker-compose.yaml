@@ -11,8 +11,15 @@ services:
 
   client:
     build:
-      context: ./client
+      context: ./clienta
       dockerfile: dockerfile
     container_name: Rachhann-client
     ports:
       - "8022:80"
+  fastapi:
+    build:
+      context: .
+      dockerfile: fastapi/Dockerfile
+    container_name: fastapi
+    ports:
+      - "1244:8000"
