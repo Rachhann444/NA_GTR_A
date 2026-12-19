@@ -3,12 +3,12 @@ import os
 from bson import ObjectId  # type: ignore[import-not-found]
 from pymongo import AsyncMongoClient  # type: ignore[import-not-found]
 
-DATABASE = "tra_mongodb"
+DATABASE = "rachhann_mongodb"
 
 # Inside Docker, use the compose service name "mongodb" and the internal port 27017.
 MONGO_URL = os.getenv(
     "MONGO_URL",
-    "mongodb://admin:adminadmin@mongodb:27017/?authSource=admin",
+    "mongodb://admin:Rachhann123@rachhann-mongodb:27017/rachhann_mongodb?authSource=admin",
 )
 
 client = AsyncMongoClient(MONGO_URL, serverSelectionTimeoutMS=5000)

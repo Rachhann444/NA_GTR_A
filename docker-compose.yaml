@@ -11,8 +11,8 @@ services:
 
   client:
     build:
-      context: ./clienta
-      dockerfile: dockerfile
+      context: ./client
+      dockerfile: Dockerfile
     container_name: Rachhann-client
     ports:
       - "8022:80"
@@ -35,11 +35,11 @@ services:
     ports:
       - "8023:8000"
 
-  Rachhann-mongodb:
+  rachhann-mongodb:
     build:
       context: .
       dockerfile: mongodb/Dockerfile
-    container_name: Rachhann-mongodb
+    container_name: rachhann-mongodb
     environment:
       - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME}
       - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD}
